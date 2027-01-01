@@ -17,10 +17,10 @@
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.8",
     "@astrojs/sitemap": "^3.7.4",
-    "@fontsource-variable/hanken-grotesk": "^5.3.0",
-    "@fontsource-variable/jetbrains-mono": "^5.3.0",
-    "@fontsource-variable/onest": "^5.3.1",
-    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "@fontsource-variable/hanken-grotesk": "^6.0.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource-variable/onest": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.2",
     "astro": "^7.4.11",
     "three": "^0.187.0"
   },
